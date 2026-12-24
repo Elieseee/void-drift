@@ -276,10 +276,11 @@ button {
 }
 
 .title-sub {
-  max-width: 420px;
+  max-width: 440px;
   color: var(--muted);
   font-size: 14px;
   line-height: 1.5;
+  text-wrap: balance;
 }
 
 .best-strip {

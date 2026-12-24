@@ -349,8 +349,8 @@ export function App() {
             <span className="title-eyebrow">Tactical Orbital Roguelite</span>
             <h1 className="title-logo">VOID DRIFT</h1>
             <p className="title-sub">
-              Outmaneuver interceptor laser locks, chain phase-dash EMP blasts, draft weapon
-              upgrades, and survive the Void Dreadnought every 5 waves.
+              Outmaneuver interceptor laser locks, chain EMP phase dashes, draft upgrades, and
+              survive the Void Dreadnought every 5 waves.
             </p>
             <div className="best-strip">
               <span>BEST {progress.bestScore.toLocaleString()}</span>
@@ -410,8 +410,10 @@ export function App() {
 
       {s.phase === "paused" && (
         <div className="overlay">
-          <div className="menu-card" role="dialog" aria-modal="true" aria-label="Paused">
-            <h2 style={{ fontSize: 28, fontWeight: 800, letterSpacing: "0.08em" }}>PAUSED</h2>
+          <div className="menu-card" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+            <h2 id="pause-title" style={{ fontSize: 28, fontWeight: 800, letterSpacing: "0.08em" }}>
+              PAUSED
+            </h2>
             <p className="title-sub">Wave {s.wave} · Score {s.stats.score.toLocaleString()}</p>
             <button className="cta-btn" onClick={handleTogglePause}>
               Resume Sortie
