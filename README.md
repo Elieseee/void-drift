@@ -9,6 +9,8 @@
 
 **[Play Live in Your Browser](https://elieseee.github.io/void-drift/)**
 
+![Void Drift live gameplay screenshot](docs/screenshots/void-drift-gameplay.png)
+
 ---
 
 ## Key Features
